@@ -5,7 +5,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import Mock
 
 from customer import customers
-from interface import App
+from main import App
 from simulation import Simulation
 from statistics_report import compare, save
 
